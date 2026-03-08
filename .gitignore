@@ -1,0 +1,14 @@
+# SSH keys
+devops-key
+devops-key.pub
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# OS
+.DS_Store
+Thumbs.db
