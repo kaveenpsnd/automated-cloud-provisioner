@@ -1,4 +1,4 @@
-# ACIP — Automated Cloud Infrastructure Pipeline
+# ACIP | Automated Cloud Infrastructure Pipeline
 
 An end-to-end DevOps pipeline that **provisions** cloud infrastructure on AWS with Terraform, **configures** it with Ansible, and **deploys** a Prometheus + Grafana monitoring stack using Docker Compose.
 
